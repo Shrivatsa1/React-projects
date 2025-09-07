@@ -1,0 +1,94 @@
+*{
+    padding:0px;
+    margin:0px;
+    box-sizing: border-box;
+}
+
+body{
+    font-family:sans-serif;
+    background-color: #181c1f;
+    color:#bdd1d4;
+    margin:2rem;
+    overflow: hidden;
+}
+
+.content{
+    height: 90vh;
+    width:100%;
+    border: 1px solid red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.main{
+    
+}
+header{
+    margin:2rem 0;
+    display:flex;
+    gap:1.5rem;
+    align-items:center;
+    justify-items: center;
+
+}
+
+header img{
+    width:3rem;
+    object-fit:contain;
+}
+
+header h1 {
+  margin: 0;
+  color: #48d9f3;
+}
+
+header p {
+  margin: 0;
+  color: #82c2ce;
+}
+
+#tabs{
+    max-width:62rem;
+    margin:2rem 2rem;
+    overflow: hidden;
+}
+
+#tabs menu{
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:0.25rem;
+}
+
+#tabs button{
+    font:inherit;
+    font-size:0.85rem;
+    background-color: #282f33;
+    border:none;
+    border-bottom-color:#48d9f3;
+    color:#e0eff1;
+    border-radius:4px 4px 0 0;
+    padding:0.75rem 1rem;
+    cursor:pointer;
+    transition:all 0.2s ease-out;
+}
+
+#tabs button:hover,
+#tabs button.active{
+    background-color:#48d9f3;
+    color:#273133;
+}
+
+#tab-content{
+    background-color:#2d3942;
+    border-radius:0 4px 4px 4px;
+    padding:1rem;
+    height: 13rem;
+    width: 23.5rem;
+}
+
+#tab-content li{
+    margin:1rem 1rem;
+}
